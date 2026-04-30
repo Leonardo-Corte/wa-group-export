@@ -1,0 +1,10 @@
+node_modules/
+output/
+wa-profile/
+wajs-session/
+.wwebjs_cache/
+.wwebjs_auth/
+*.log
+trigger.txt
+groups.txt
+.DS_Store
